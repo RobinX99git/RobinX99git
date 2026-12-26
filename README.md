@@ -1,52 +1,63 @@
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+
+# Robin Mia
+
+### Web Developer · Budapest, Hungary
+
+**Cinematic websites, AI chatbots and Python automation for local businesses.**
+
+[![Fiverr](https://img.shields.io/badge/Fiverr-robinmaipro-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/robinmaipro)
+[![Upwork](https://img.shields.io/badge/Upwork-Robin_M.-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01685e7ec63cd69416)
+[![GitHub Pages](https://img.shields.io/badge/Live_Work-GitHub_Pages-111111?style=for-the-badge&logo=github&logoColor=white)](https://robinx99git.github.io/lecso-hungarian-restaurant/)
+
 </div>
 
-###
+---
+
+## What I build
+
+- **Restaurant and local-business websites** — real photography, menus, booking links, Google Maps and mobile-first layouts
+- **Cinematic scroll experiences** — GSAP animation, layered visuals and storytelling sections
+- **AI chatbots** — menu, opening-hours and customer-question assistants for business websites
+- **Django web apps** — booking systems, dashboards and database-backed tools
+- **Python automation** — Excel cleaning, data processing, bots and repetitive-task automation
+
+## Featured work
+
+| Project | What it shows | Live |
+|---|---|---|
+| **Lecsó Hungarian Restaurant** | Cinematic scroll site with day-to-night story, signature dishes, menu and visit section | [Open website](https://robinx99git.github.io/lecso-hungarian-restaurant/) |
+| **Dhaka Restaurant v2** | Restaurant website with menu, gallery and AI chatbot | [Open website](https://robinx99git.github.io/3d-restaurant-website-demo/v2/) |
+| **3D Burger Website** | Animated food landing page | [Open website](https://robinx99git.github.io/3d-burger-website/) |
+| **TableBook** | Django restaurant booking system | [View code](https://github.com/RobinX99git/django-restaurant-booking) |
+
+## Tools
 
 <div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
 </div>
 
-###
+## How I work
+
+1. Understand the business, customers and real content first.
+2. Design around the brand — not a generic template.
+3. Build fast, responsive pages that work properly on phones.
+4. Test live links, buttons, images and layout before delivery.
+
+---
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=maurodesouza.maurodesouza&"  />
+
+**Building websites that help local businesses look trusted and get more customers.**
+
 </div>
-
-###
-
-<h1 align="center">hey there 👋</h1>
-
-###
-
-<h3 align="left">👩‍💻  About Me</h3>
-
-###
-
-<p align="left">I'm ... from ....<br><br>- 🔭 I’m working as ...<br>- 📚 I'm currently learning ...<br>- ⚡ In my free time I ...</p>
-
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="" height="40" alt=""  />
-  <img 
-</div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=maurodesouza&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
-
-###
