@@ -1,24 +1,24 @@
 <div align="center">
 
-# Robin Mia
+<img src="./assets/hero.svg" width="100%" alt="Robin Mia — Web Developer in Budapest" />
 
-### Web Developer · Budapest, Hungary
-
-**Cinematic websites, AI chatbots and Python automation for local businesses.**
+<br/>
 
 [![Fiverr](https://img.shields.io/badge/Fiverr-robinmaipro-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/robinmaipro)
 [![Upwork](https://img.shields.io/badge/Upwork-Robin_M.-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01685e7ec63cd69416)
-[![GitHub Pages](https://img.shields.io/badge/Live_Work-GitHub_Pages-111111?style=for-the-badge&logo=github&logoColor=white)](https://robinx99git.github.io/lecso-hungarian-restaurant/)
+[![Live Work](https://img.shields.io/badge/Live_Work-Open-111111?style=for-the-badge&logo=github&logoColor=white)](https://robinx99git.github.io/lecso-hungarian-restaurant/)
 
 </div>
 
----
+<br/>
+
+<img src="./assets/bento.svg" width="100%" alt="Websites that build trust and bring customers" />
 
 ## What I build
 
-- **Restaurant and local-business websites** — real photography, menus, booking links, Google Maps and mobile-first layouts
+- **Restaurant and local-business websites** — menus, booking links, Google Maps and mobile-first layouts
 - **Cinematic scroll experiences** — GSAP animation, layered visuals and storytelling sections
-- **AI chatbots** — menu, opening-hours and customer-question assistants for business websites
+- **AI chatbots** — menu, opening-hours and customer-question assistants
 - **Django web apps** — booking systems, dashboards and database-backed tools
 - **Python automation** — Excel cleaning, data processing, bots and repetitive-task automation
 
@@ -31,7 +31,7 @@
 | **3D Burger Website** | Animated food landing page | [Open website](https://robinx99git.github.io/3d-burger-website/) |
 | **TableBook** | Django restaurant booking system | [View code](https://github.com/RobinX99git/django-restaurant-booking) |
 
-## Tools
+## Stack
 
 <div align="center">
 
