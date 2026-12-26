@@ -4,10 +4,6 @@
 
 <br/>
 
-[![Fiverr](https://img.shields.io/badge/Fiverr-robinmaipro-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/robinmaipro)
-[![Upwork](https://img.shields.io/badge/Upwork-Robin_M.-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01685e7ec63cd69416)
-[![Live Work](https://img.shields.io/badge/Live_Work-Open-111111?style=for-the-badge&logo=github&logoColor=white)](https://robinx99git.github.io/lecso-hungarian-restaurant/)
-
 </div>
 
 <br/>
@@ -53,6 +49,16 @@
 2. Design around the brand — not a generic template.
 3. Build fast, responsive pages that work properly on phones.
 4. Test live links, buttons, images and layout before delivery.
+
+## Connect with me
+
+<div align="center">
+
+[![Fiverr](https://img.shields.io/badge/Fiverr-robinmaipro-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/robinmaipro)
+[![Upwork](https://img.shields.io/badge/Upwork-Robin_M.-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01685e7ec63cd69416)
+[![Live Work](https://img.shields.io/badge/Live_Work-Open-111111?style=for-the-badge&logo=github&logoColor=white)](https://robinx99git.github.io/lecso-hungarian-restaurant/)
+
+</div>
 
 ---
 

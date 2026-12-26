@@ -6,7 +6,7 @@
 <clipPath id="left"><rect x="0" y="0" width="790" height="330" rx="30"/></clipPath>
 <clipPath id="right"><rect x="815" y="0" width="385" height="330" rx="30"/></clipPath>
 </defs>
-<g clip-path="url(#left)"><rect width="790" height="330" fill="#180d0d"/><circle cx="120" cy="40" r="300" fill="url(#r)" filter="url(#blur)"><animate attributeName="cx" values="100;300;100" dur="15s" repeatCount="indefinite"/></circle><circle cx="720" cy="330" r="260" fill="url(#g)" filter="url(#blur)"><animate attributeName="cx" values="720;520;720" dur="17s" repeatCount="indefinite"/></circle><rect x="1" y="1" width="788" height="328" rx="30" fill="none" stroke="#fff" stroke-opacity=".15"/></g>
+<g clip-path="url(#left)"><rect width="790" height="330" fill="#180d0d"/><circle cx="120" cy="40" r="300" fill="url(#r)" filter="url(#blur)"><animate attributeName="cx" values="40;520;40" dur="8s" repeatCount="indefinite"/></circle><circle cx="720" cy="330" r="260" fill="url(#g)" filter="url(#blur)"><animate attributeName="cx" values="760;260;760" dur="9s" repeatCount="indefinite"/></circle><rect x="1" y="1" width="788" height="328" rx="30" fill="none" stroke="#fff" stroke-opacity=".15"/></g>
 <text x="55" y="78" font-family="Arial, sans-serif" font-size="16" letter-spacing="5" fill="#f3c6a5">FOR LOCAL BUSINESSES</text>
 <text x="55" y="150" font-family="Georgia, serif" font-size="54" font-weight="700" fill="#fff8ec">Websites that build trust</text>
 <text x="55" y="215" font-family="Georgia, serif" font-size="54" font-weight="700" fill="#fff8ec">and bring customers.</text>

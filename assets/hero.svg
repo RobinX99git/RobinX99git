@@ -9,9 +9,9 @@
 </defs>
 <g clip-path="url(#clip)">
 <rect width="1200" height="430" fill="url(#bg)"/>
-<circle cx="250" cy="90" r="280" fill="url(#a)" filter="url(#blur)"><animate attributeName="cx" values="220;360;220" dur="14s" repeatCount="indefinite"/><animate attributeName="cy" values="70;170;70" dur="17s" repeatCount="indefinite"/></circle>
-<circle cx="980" cy="80" r="300" fill="url(#b)" filter="url(#blur)"><animate attributeName="cx" values="1000;850;1000" dur="16s" repeatCount="indefinite"/><animate attributeName="cy" values="60;180;60" dur="13s" repeatCount="indefinite"/></circle>
-<circle cx="760" cy="430" r="300" fill="url(#c)" filter="url(#blur)"><animate attributeName="cx" values="720;930;720" dur="18s" repeatCount="indefinite"/></circle>
+<circle cx="250" cy="90" r="280" fill="url(#a)" filter="url(#blur)"><animate attributeName="cx" values="120;520;120" dur="8s" repeatCount="indefinite"/><animate attributeName="cy" values="70;170;70" dur="17s" repeatCount="indefinite"/></circle>
+<circle cx="980" cy="80" r="300" fill="url(#b)" filter="url(#blur)"><animate attributeName="cx" values="1080;650;1080" dur="9s" repeatCount="indefinite"/><animate attributeName="cy" values="60;180;60" dur="13s" repeatCount="indefinite"/></circle>
+<circle cx="760" cy="430" r="300" fill="url(#c)" filter="url(#blur)"><animate attributeName="cx" values="420;980;420" dur="10s" repeatCount="indefinite"/></circle>
 <rect x="1" y="1" width="1198" height="428" rx="34" fill="none" stroke="#ffffff" stroke-opacity=".16"/>
 <text x="600" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" letter-spacing="7" fill="#f3d9b8">BUDAPEST · HUNGARY</text>
 <text x="600" y="205" text-anchor="middle" font-family="Georgia, serif" font-size="104" font-weight="700" fill="#fff8ec">Robin Mia</text>
